@@ -77,11 +77,13 @@ const filteredEntries = entries.filter((entry) => {
 
 
   return (
-    <div style={{ maxWidth: "600px", margin: "40px auto" }}>
+    <div style={{ maxWidth: "600px", margin: "50px auto" }}>
       <h1 style={{ textAlign: "center", marginBottom: "25px" }}>TIME CAPSULE</h1>
-      <P>Some moments deserve to reamin exactly as they were felt.</P>
+     <p style={{ marginBottom: "20px" }}>
+    Some moments deserve to remain exactly as they were felt.
+    </p>
 
-    <div style={{ marginBottom: "30px" }}>
+    <div style={{ marginBottom: "40px" }}>
       <form onSubmit={handleSubmit}>
         <input
           type="text"
